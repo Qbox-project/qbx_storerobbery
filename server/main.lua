@@ -57,7 +57,7 @@ local function hasEnoughPolice(source)
     if exports.qbx_core:GetDutyCountType('leo') >= sharedConfig.minimumCops then return true end
 
     if sharedConfig.notEnoughCopsNotify then
-        exports.qbx_core:Notify(source, locale('error.no_police', {Required = sharedConfig.minimumCops}), 'error')
+        exports.qbx_core:Notify(source, locale('error.no_police', sharedConfig.minimumCops), 'error')
     end
     return false
 end
@@ -197,7 +197,7 @@ local function completeSafe(src, combination)
     local numMarkedBills = math.random(config.safeReward.markedBillsAmount.min, config.safeReward.markedBillsAmount.max)
     local billsMeta = {
         worth = worthMarkedBills,
-        description = locale('text.value', {value = worthMarkedBills})
+        description = locale('text.value', worthMarkedBills)
     }
 
     startedSafe[src] = nil
