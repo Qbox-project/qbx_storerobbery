@@ -229,7 +229,6 @@ CreateThread(function()
                     if not hasShownText then
                         hasShownText = true
                         lib.showTextUI(locale('text.register_empty'), {position = 'left-center'})
-                        exports['qbx-core']:DrawText()
                     end
                 else
                     qbx.drawText3d({text = locale('text.register_empty'), coords = sharedConfig.registers[i].coords})
