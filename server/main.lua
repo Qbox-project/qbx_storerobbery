@@ -130,9 +130,9 @@ RegisterNetEvent('qbx_storerobbery:server:registerOpened', function(isDone)
     startedRegister[src] = nil
     player.Functions.AddMoney('cash', math.random(config.registerReward.min, config.registerReward.max))
 
-    if config.registerReward.chanceAtSticky > math.random(0, 100) then
-        local safe = sharedConfig.safes[register.safeKey]
-        local code = safeCodes[register.safeKey]
+    local safe = sharedConfig.safes[register.safeKey]
+    local code = safeCodes[register.safeKey]
+    if safe and code and config.registerReward.chanceAtSticky > math.random(0, 100) then
         local info
         if safe.type == 'keypad' then
             info = {label = locale('text.safe_code') .. tostring(code)}
