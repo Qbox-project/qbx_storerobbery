@@ -2,10 +2,12 @@
     "error": {
         "no_police": "Pas assez de policiers (%s Requis)",
         "process_canceled": "Annulé..",
+        "missing_items": "Vous n'avez pas les objets nécessaires",
         "lockpick_broken": "Vous avez cassé l'outil de crochetage"
     },
     "text": {
         "register_empty": "La caisse est vide",
+        "open_register": "Ouvrir la caisse",
         "try_combination": "~g~E~w~ - Essayer la combinaison",
         "safe_opened": "Coffre-fort ouvert",
         "emptying_the_register": "Vide la caisse..",

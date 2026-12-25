@@ -2,10 +2,12 @@
     "error": {
         "no_police": "Niet genoeg politieagenten (%s vereist)",
         "process_canceled": "Proces geannuleerd...",
+        "missing_items": "Je hebt niet de juiste spullen",
         "lockpick_broken": "Je lockpick is gebroken"
     },
     "text": {
         "register_empty": "De kassa is leeg",
+        "open_register": "Kassa openen",
         "try_combination": "~g~E~w~ - Probeer de combinatie",
         "safe_opened": "Kluis geopend",
         "emptying_the_register": "Kassa leeghalen...",

@@ -97,7 +97,7 @@ RegisterNetEvent('qbx_storerobbery:server:checkStatus', function()
     local hasLockpick = exports.ox_inventory:Search(src, 'count', 'lockpick') > 0
     local hasAdvanced = exports.ox_inventory:Search(src, 'count', 'advancedlockpick') > 0
     if not hasLockpick and not hasAdvanced then
-        exports.qbx_core:Notify(src, 'You don\'t have the appropriate items', 'error')
+        exports.qbx_core:Notify(src, locale('error.missing_items'), 'error')
         return
     end
 

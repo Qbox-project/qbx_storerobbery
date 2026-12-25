@@ -2,10 +2,12 @@
   "error": {
     "no_police": "Yeterli Polis Yok (%s Gerekli)",
     "process_canceled": "İşlem iptal edildi..",
+    "missing_items": "Gerekli eşyalara sahip değilsin",
     "lockpick_broken": "Kilit açma aletini kırdın"
   },
   "text": {
     "register_empty": "Kasa boş",
+    "open_register": "Kasayı aç",
     "try_combination": "~g~E~w~ - Kombinasyonu Deneyin",
     "safe_opened": "Kasa Açıldı",
     "emptying_the_register": "Kasa boşaltılıyor..",

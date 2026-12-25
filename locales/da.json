@@ -2,10 +2,12 @@
     "error": {
         "no_police": "Ikke nok politi (%s krævet)",
         "process_canceled": "Processen annulleret..",
+        "missing_items": "Du har ikke de rette genstande",
         "lockpick_broken": "Du brækkede låsedirken"
     },
     "text": {
         "register_empty": "Kasseapparatet er tomt",
+        "open_register": "Åbn kasseapparatet",
         "try_combination": "~g~E~w~ - Prøv kombination",
         "safe_opened": "Pengeskabet er åbnet",
         "emptying_the_register": "Tømmer kasseapparatet..",
