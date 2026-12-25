@@ -9,7 +9,8 @@
         "try_combination": "~g~E~w~ - Essayer la combinaison",
         "safe_opened": "Coffre-fort ouvert",
         "emptying_the_register": "Vide la caisse..",
-        "safe_code": "Code du Coffre-fort: "
+        "safe_code": "Code du Coffre-fort: ",
+        "value": "Valeur: $%s"
     },
     "alert": {
         "register": "Quelqu'un force la caisse!",
