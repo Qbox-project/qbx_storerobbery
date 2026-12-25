@@ -30,11 +30,11 @@ return {
         [26] = {coords = vec3(-3242.24, 999.98, 12.83), robbed = false, time = 0, safeKey = 13, camId = 25},
         [27] = {coords = vec3(-3041.14, 583.87, 7.9), robbed = false, time = 0, safeKey = 14, camId = 27},
         [28] = {coords = vec3(-3038.92, 584.5, 7.9), robbed = false, time = 0, safeKey = 14, camId = 27},
-        [29] = {coords = vec3(-1222.03, -908.32, 12.32), robbed = false, time = 0, safeKey = 16, camId = 29},
-        [30] = {coords = vec3(-1486.26, -378.0, 40.16), robbed = false, time = 0, safeKey = 17, camId = 30},
-        [31] = {coords = vec3(1134.15, -982.53, 46.41), robbed = false, time = 0, safeKey = 18, camId = 31},
-        [32] = {coords = vec3(1165.9, 2710.81, 38.15), robbed = false, time = 0, safeKey = 19, camId = 32},
-        [33] = {coords = vec3(-2966.46, 390.89, 15.04), robbed = false, time = 0, safeKey = 21, camId = 33},
+        [29] = {coords = vec3(-1222.03, -908.32, 12.32), robbed = false, time = 0, safeKey = 15, camId = 29},
+        [30] = {coords = vec3(-1486.26, -378.0, 40.16), robbed = false, time = 0, safeKey = 16, camId = 30},
+        [31] = {coords = vec3(1134.15, -982.53, 46.41), robbed = false, time = 0, safeKey = 17, camId = 31},
+        [32] = {coords = vec3(1165.9, 2710.81, 38.15), robbed = false, time = 0, safeKey = 18, camId = 32},
+        [33] = {coords = vec3(-2966.46, 390.89, 15.04), robbed = false, time = 0, safeKey = 19, camId = 33},
 
 
         -- Gabz MLOs
@@ -78,8 +78,8 @@ return {
 
     safes = {
         [1] = {coords = vec3(-709.74, -904.15, 19.21), type = "keypad", robbed = false, camId = 2},
-        [2] = {coords = vec3(31.19, -1339.27, 29.5), type = "keypad", robbed = false, camId = 4},
-        [3] = {coords = vec3(28.15, -1339.23, 29.5), type = "keypad", robbed = false, camId = 6},
+        [2] = {coords = vec3(28.15, -1339.23, 29.5), type = "keypad", robbed = false, camId = 4},
+        [3] = {coords = vec3(-43.43, -1748.3, 29.42), type = "keypad", robbed = false, camId = 6},
         [4] = {coords = vec3(1159.46, -314.05, 69.2), type = "keypad", robbed = false, camId = 8},
         [5] = {coords = vec3(378.11, 333.36, 103.57), type = "keypad", robbed = false, camId = 10},
         [6] = {coords = vec3(-1829.27, 798.76, 138.19), type = "keypad", robbed = false, camId = 12},
@@ -105,7 +105,7 @@ return {
         [5] = {coords = vec3(381.06, 332.62, 103.57), type = "keypad", robbed = false, camId = 10},
         [6] = {coords = vec3(-1829.27, 798.76, 138.19), type = "keypad", robbed = false, camId = 12},
         [7] = {coords = vec3(2549.4, 387.85, 108.62), type = "keypad", robbed = false, camId = 14},
-        [8] = {coords = vec3(2672.69, 3286.63, 55.24), type = "keypad", robbed = false, camId = 16},
+        [8] = {coords = vec3(2674.36, 3289.25, 55.24), type = "keypad", robbed = false, camId = 16},
         [9] = {coords = vec3(1961.84, 3750.26, 32.34), type = "keypad", robbed = false, camId = 18},
         [10] = {coords = vec3(543.77, 2662.53, 42.16), type = "keypad", robbed = false, camId = 20},
         [11] = {coords = vec3(1737.45, 6419.45, 35.04), type = "keypad", robbed = false, camId = 22},
