@@ -31,6 +31,21 @@ local function getClosestSafe(coords)
     return closestSafeIndex
 end
 
+local function getSafeOfRegister(register)
+    local safe = sharedConfig.safes[register.safeKey]
+    if safe and #(register.coords - safe.coords) <= 50 then return register.safeKey end
+
+    -- older configs link some registers to the safe of another store
+    local safeIndex, safeDistance = register.safeKey, 50
+    for i = 1, #sharedConfig.safes do
+        local distance = #(register.coords - sharedConfig.safes[i].coords)
+        if distance <= safeDistance then
+            safeIndex, safeDistance = i, distance
+        end
+    end
+    return safeIndex
+end
+
 local function updateRobbables()
     TriggerClientEvent('qbx_storerobbery:client:updatedRobbables', -1, sharedConfig.registers, sharedConfig.safes)
 end
@@ -130,8 +145,9 @@ RegisterNetEvent('qbx_storerobbery:server:registerOpened', function(isDone)
     startedRegister[src] = nil
     player.Functions.AddMoney('cash', math.random(config.registerReward.min, config.registerReward.max))
 
-    local safe = sharedConfig.safes[register.safeKey]
-    local code = safeCodes[register.safeKey]
+    local safeIndex = getSafeOfRegister(register)
+    local safe = sharedConfig.safes[safeIndex]
+    local code = safeCodes[safeIndex]
     if safe and code and config.registerReward.chanceAtSticky > math.random(0, 100) then
         local info
         if safe.type == 'keypad' then
