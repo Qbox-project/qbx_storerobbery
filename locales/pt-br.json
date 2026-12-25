@@ -2,10 +2,12 @@
     "error": {
         "no_police": "Policiais Insuficientes (%s Requeridos)",
         "process_canceled": "Processo cancelado..",
+        "missing_items": "Você não tem os itens necessários",
         "lockpick_broken": "Você Quebrou o Lock Pick"
     },
     "text": {
         "register_empty": "A Caixa Registradora Está Vazia",
+        "open_register": "Abrir a Caixa Registradora",
         "try_combination": "~g~E~w~ - Tentar Combinação",
         "safe_opened": "Cofre Aberto",
         "emptying_the_register": "Esvaziando a Caixa Registradora..",

@@ -2,10 +2,12 @@
     "error": {
         "no_police": "Niewystarczająca liczba policjantów (wymagane %s)",
         "process_canceled": "Proces anulowany..",
+        "missing_items": "Nie masz odpowiednich przedmiotów",
         "lockpick_broken": "Złamano wytrych"
     },
     "text": {
         "register_empty": "Kasa jest pusta",
+        "open_register": "Otwórz kasę",
         "try_combination": "~g~E~w~ - Spróbuj kombinacji",
         "safe_opened": "Sejf otwarty",
         "emptying_the_register": "Opróżnianie kasy..",

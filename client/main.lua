@@ -199,7 +199,7 @@ local function createRegisters()
                     {
                         name = k..'_register',
                         icon = 'cash-register',
-                        label = 'Open Register',
+                        label = locale('text.open_register'),
                         canInteract = function()
                             return checkInteractStatus(k)
                         end,

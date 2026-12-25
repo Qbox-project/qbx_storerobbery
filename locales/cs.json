@@ -2,10 +2,12 @@
     "error": {
         "no_police": "Nedostatek policistů (%s požadováno)",
         "process_canceled": "Proces zrušen..",
+        "missing_items": "Nemáte potřebné předměty",
         "lockpick_broken": "Zlomil(a) jste lomítko"
     },
     "text": {
         "register_empty": "Pokladna je prázdná",
+        "open_register": "Otevřít pokladnu",
         "try_combination": "~g~E~w~ - Vyzkoušet kombinaci",
         "safe_opened": "Trezor otevřen",
         "emptying_the_register": "Vyprazdňování pokladny..",

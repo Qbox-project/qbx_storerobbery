@@ -2,10 +2,12 @@
     "error": {
         "no_police": "Not Enough Police (%s Required)",
         "process_canceled": "Process canceled..",
+        "missing_items": "You don't have the appropriate items",
         "lockpick_broken": "You Broke The Lock Pick"
     },
     "text": {
         "register_empty": "The Cash Register Is Empty",
+        "open_register": "Open Register",
         "try_combination": "~g~E~w~ - Try Combination",
         "safe_opened": "Safe Opened",
         "emptying_the_register": "Emptying The Register..",

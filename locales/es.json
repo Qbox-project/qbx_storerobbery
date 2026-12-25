@@ -2,10 +2,12 @@
     "error": {
         "no_police": "No hay suficientes policia (%s son requeridos)",
         "process_canceled": "Proceso cancelado..",
+        "missing_items": "No tienes los objetos adecuados",
         "lockpick_broken": "Has roto la ganzúa"
     },
     "text": {
         "register_empty": "La caja registradora está vacía",
+        "open_register": "Abrir la caja registradora",
         "try_combination": "~g~E~w~ - Ingresa la combinación",
         "safe_opened": "Caja abierta",
         "emptying_the_register": "Vaciando caja registradora..",

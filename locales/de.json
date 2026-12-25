@@ -2,10 +2,12 @@
     "error": {
         "no_police": "Nicht genug Polizei (%s erforderlich)",
         "process_canceled": "Prozess abgebrochen..",
+        "missing_items": "Du hast nicht die nötigen Gegenstände",
         "lockpick_broken": "Du hast das Dietrich gebrochen"
     },
     "text": {
         "register_empty": "Die Kasse ist leer",
+        "open_register": "Kasse öffnen",
         "try_combination": "~g~E~w~ - Kombination versuchen",
         "safe_opened": "Tresor geöffnet",
         "emptying_the_register": "Kasse wird geleert..",
