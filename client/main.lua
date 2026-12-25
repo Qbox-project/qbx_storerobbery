@@ -252,7 +252,7 @@ CreateThread(function()
 end)
 
 CreateThread(function()
-    local hasShownText
+    local shownText
     while true do
         local coords = GetEntityCoords(cache.ped)
         local time = 800
@@ -271,8 +271,8 @@ CreateThread(function()
                     end
                 end
                 if config.useDrawText then
-                    if not hasShownText then
-                        hasShownText = true
+                    if shownText ~= text then
+                        shownText = text
                         showTextUI(text)
                     end
                 else
@@ -280,7 +280,7 @@ CreateThread(function()
                 end
             end
         end
-        if not nearby and hasShownText then hasShownText = false lib.hideTextUI() end
+        if not nearby and shownText then shownText = nil lib.hideTextUI() end
         Wait(time)
     end
 end)
