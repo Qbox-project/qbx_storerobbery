@@ -77,6 +77,13 @@ local function hasEnoughPolice(source)
     return false
 end
 
+local function giveReward(source, item, amount, metadata)
+    local success, reason = exports.ox_inventory:AddItem(source, item, amount, metadata)
+    if success or reason ~= 'inventory_full' then return end
+
+    exports.ox_inventory:CustomDrop('Loot', {{item, amount, metadata}}, GetEntityCoords(GetPlayerPed(source)))
+end
+
 RegisterNetEvent('qbx_storerobbery:server:checkStatus', function()
     local src = source
     local player = exports.qbx_core:GetPlayer(src)
@@ -157,7 +164,7 @@ RegisterNetEvent('qbx_storerobbery:server:registerOpened', function(isDone)
                 label = locale('text.safe_code') .. tostring(math.floor((code[1] % 360) / 3.60)) .. '-' .. tostring(math.floor((code[2] % 360) / 3.60)) .. '-' .. tostring(math.floor((code[3] % 360) / 3.60)) .. '-' .. tostring(math.floor((code[4] % 360) / 3.60)) .. '-' .. tostring(math.floor((code[5] % 360) / 3.60))
             }
         end
-        exports.ox_inventory:AddItem(src, 'stickynote', 1, info)
+        giveReward(src, 'stickynote', 1, info)
     end
 
     updateRobbables()
@@ -217,11 +224,13 @@ local function completeSafe(src, combination)
     }
 
     startedSafe[src] = nil
-    player.Functions.AddItem('markedbills', numMarkedBills, false, billsMeta)
+    for _ = 1, numMarkedBills do
+        giveReward(src, 'markedbills', 1, billsMeta)
+    end
     if config.safeReward.chanceAtSpecial > math.random(0, 100) then
-        player.Functions.AddItem('rolex', math.random(config.safeReward.rolexAmount.min, config.safeReward.rolexAmount.max))
+        giveReward(src, 'rolex', math.random(config.safeReward.rolexAmount.min, config.safeReward.rolexAmount.max))
         if config.safeReward.chanceAtSpecial / 2 > math.random(0, 100) then
-            player.Functions.AddItem('goldbar', config.safeReward.goldbarAmount)
+            giveReward(src, 'goldbar', config.safeReward.goldbarAmount)
         end
     end
 
