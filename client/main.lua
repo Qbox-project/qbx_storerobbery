@@ -216,6 +216,12 @@ AddEventHandler('onClientResourceStart', function(resource)
     createRegisters()
 end)
 
+---@param text string
+local function showTextUI(text)
+    text = text:gsub('~%a~', '')
+    lib.showTextUI(text, {position = 'left-center'})
+end
+
 -- Update so that the target doesnt show also
 CreateThread(function()
     local hasShownText
@@ -230,7 +236,7 @@ CreateThread(function()
                 if config.useDrawText then
                     if not hasShownText then
                         hasShownText = true
-                        lib.showTextUI(locale('text.register_empty'), {position = 'left-center'})
+                        showTextUI(locale('text.register_empty'))
                     end
                 else
                     qbx.drawText3d({text = locale('text.register_empty'), coords = sharedConfig.registers[i].coords})
@@ -267,7 +273,7 @@ CreateThread(function()
                 if config.useDrawText then
                     if not hasShownText then
                         hasShownText = true
-                        lib.showTextUI(text, {position = 'left-center'})
+                        showTextUI(text)
                     end
                 else
                     qbx.drawText3d({text = text, coords = sharedConfig.safes[i].coords})
